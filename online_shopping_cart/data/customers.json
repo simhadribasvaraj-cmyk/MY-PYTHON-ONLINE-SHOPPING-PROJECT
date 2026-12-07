@@ -1,0 +1,20 @@
+[
+    {
+        "customer_id": "C001",
+        "name": "Aarav Sharma",
+        "phone": "9876543210",
+        "address": "12 MG Road, Pune"
+    },
+    {
+        "customer_id": "C002",
+        "name": "Meera Patel",
+        "phone": "9123456780",
+        "address": "44 Lake View, Ahmedabad"
+    },
+    {
+        "customer_id": "123",
+        "name": "SIMHADRI",
+        "phone": "701344`782",
+        "address": "VIZAG"
+    }
+]

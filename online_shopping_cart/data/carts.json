@@ -1,0 +1,20 @@
+[
+    {
+        "customer_id": "123",
+        "cart_items": [
+            {
+                "product_id": "P006",
+                "quantity": 1
+            }
+        ]
+    },
+    {
+        "customer_id": "C001",
+        "cart_items": [
+            {
+                "product_id": "P001",
+                "quantity": 2
+            }
+        ]
+    }
+]

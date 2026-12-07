@@ -1,0 +1,11 @@
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data"
+REPORTS_DIR = BASE_DIR / "reports"
+
+DISCOUNT_THRESHOLD = 5000.0
+DISCOUNT_RATE = 0.10
+DELIVERY_CHARGE = 150.0
+FREE_DELIVERY_THRESHOLD = 5000.0
+
